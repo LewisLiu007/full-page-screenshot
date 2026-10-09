@@ -1,11 +1,23 @@
 ---
 name: full-page-screenshot
+version: 1.0.0
+display_name: 网页全页截图
+display_name_en: Full Page Screenshot
 description: |
   在浏览器中对网页做完整长截图（full-page screenshot），生成一张包含页面所有内容的 PNG 长图。
   触发场景：用户要求对网页截长图、全页截图、完整截图、long screenshot、full page capture，
   或要求把网页/文章/报告截成一张完整的图片。支持用户已打开的 tab 或指定 URL。
   自动处理 SPA 内部滚动容器、懒加载图片、超长页面分片拼接。
   无外部依赖，直连 Chrome DevTools 协议完成所有操作。
+description_zh: |
+  在浏览器中对网页做完整长截图，生成一张包含页面所有内容的 PNG 长图。
+  支持用户已打开的 tab 或指定 URL，自动处理 SPA 内部滚动容器、懒加载图片、超长页面分片拼接。
+  无外部依赖，直连 Chrome DevTools 协议完成所有操作。
+description_en: |
+  Captures a full-page screenshot of any webpage in the browser, producing a single PNG image
+  that covers all scrollable content. Supports both open tabs and URLs, handles SPA scroll
+  containers, lazy-loaded images, and ultra-long pages via tiled stitching.
+  No external dependencies — connects directly to Chrome DevTools Protocol.
 ---
 
 # Full Page Screenshot
